@@ -26,10 +26,3 @@
 
 #### 7주차 실습 보고서 : USB 카메라
 [2022.10.19 실습 보고서](https://github.com/ascody/Embedded-System-Practice/wiki/2022.10.19-%EC%8B%A4%EC%8A%B5-%EB%B3%B4%EA%B3%A0%EC%84%9C)
-
-
----
-# 개별프로젝트 : IP카메라
-
-### 제안서
-[개별프로젝트](https://github.com/ascody/Embedded-System-Practice/wiki/%EA%B0%9C%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%9C%EC%95%88%EC%84%9C)
