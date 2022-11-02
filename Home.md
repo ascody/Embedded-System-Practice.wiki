@@ -1,6 +1,14 @@
 # HACCP 온습도 모니터링 시스템
 
+### 개요
 > HACCP 관리시스템에 설치되는 온습도 모니터링 시스템 개발을 위한 실습
+
+### 실습 내용
+> <b>온습도 센서 조작</b> <br>
+<b>Node-RED를 이용한 서버 연결</b><br>
+<b>MariaDB를 활용해 DB에 데이터 저장</b><br>
+<b>USB 카메라를 이용한 모니터링</b>
+
 
 #### 3주차 실습 보고서 : 라즈베리 파이 설치
 [2022.09.21 실습 보고서](https://github.com/ascody/Embedded-System-Practice/wiki/2022.09.21-%EC%8B%A4%EC%8A%B5-%EB%B3%B4%EA%B3%A0%EC%84%9C)
