@@ -26,3 +26,16 @@
 
 #### 7주차 실습 보고서 : USB 카메라
 [2022.10.19 실습 보고서](https://github.com/ascody/Embedded-System-Practice/wiki/2022.10.19-%EC%8B%A4%EC%8A%B5-%EB%B3%B4%EA%B3%A0%EC%84%9C)
+
+
+---
+# IP카메라
+
+### 개요
+> <b>변려동물 양육 가구를 위한 IP카메라 제작</b>
+
+### 제안서
+[개별프로젝트 제안서](https://github.com/ascody/Embedded-System-Practice/wiki/%EA%B0%9C%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A0%9C%EC%95%88%EC%84%9C)
+
+### 구성도
+![](https://github.com/ascody/Embedded-System-Practice/blob/main/%EA%B0%9C%EB%B3%84%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/%EA%B5%AC%EC%84%B1%EB%8F%84.png?raw=true)
